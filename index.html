@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revanth Reddy Avuthu — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <span class="nav-logo">RRA</span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-inner">
+      <p class="hero-eyebrow"><span class="dot"></span> Available for opportunities</p>
+      <h1>Revanth Reddy<br /><span class="name-accent">Avuthu</span></h1>
+      <p class="hero-role">
+        <span class="mono">$ </span>Software Engineer · Backend &amp; ML
+      </p>
+      <p class="hero-bio">
+        Final-year CSE student at NIT Andhra Pradesh building production-grade backend systems and machine learning pipelines. Focused on clean architecture, meaningful abstractions, and systems that actually ship.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:revanthreddyavuthu@gmail.com" class="btn btn-primary">Get in touch</a>
+        <a href="https://github.com/RevanthReddyAvuthu" target="_blank" rel="noopener" class="btn btn-ghost">GitHub →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">3+</span>
+          <span class="stat-label">Projects shipped</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100+</span>
+          <span class="stat-label">Students mentored</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">Top 5%</span>
+          <span class="stat-label">NPTEL Cloud Computing</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-code" aria-hidden="true">
+      <div class="code-card">
+        <div class="code-bar">
+          <span></span><span></span><span></span>
+          <span class="code-filename">revanth.java</span>
+        </div>
+        <pre><code><span class="c-kw">public class</span> <span class="c-cls">Revanth</span> {
+
+  <span class="c-kw">private final</span> String role =
+    <span class="c-str">"Software Engineer"</span>;
+
+  <span class="c-kw">private</span> String[] stack = {
+    <span class="c-str">"Spring Boot"</span>,
+    <span class="c-str">"PostgreSQL"</span>,
+    <span class="c-str">"PyTorch"</span>,
+    <span class="c-str">"Docker"</span>
+  };
+
+  <span class="c-kw">public boolean</span> isAvailable() {
+    <span class="c-kw">return true</span>;
+  }
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-inner">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2024 – 2025</span>
+            <span class="timeline-tag">NIT Andhra Pradesh</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Teaching Assistant — Java Programming</h3>
+            <ul>
+              <li>Assisted 100+ students with Java, OOP concepts, debugging and lab sessions.</li>
+              <li>Conducted doubt-clearing sessions and guided practical implementation of DSA.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top: 4rem;">Leadership</h2>
+      <div class="leadership-grid">
+        <div class="card">
+          <span class="card-tag">IEEE</span>
+          <p>Student Chair, IEEE Student Branch, NIT Andhra Pradesh (2025–2026)</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">TEDx</span>
+          <p>Sponsorship Lead, TEDx NIT Andhra Pradesh</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">IEEEXtreme</span>
+          <p>Student Ambassador, IEEEXtreme 18.0</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">Google</span>
+          <p>Google Student Ambassador, NIT Andhra Pradesh</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-alt" id="projects">
+    <div class="section-inner">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">⚙</span>
+            <div class="project-stack">
+              <span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span><span>JWT</span>
+            </div>
+          </div>
+          <h3>Interview Tracker System</h3>
+          <p>Recruitment management platform for candidate tracking, interview scheduling, and hiring workflows. JWT auth, role-based access, microservices architecture.</p>
+          <ul class="project-highlights">
+            <li>REST APIs for pipeline tracking, feedback, resume upload &amp; notifications</li>
+            <li>Optimized PostgreSQL schema &amp; query design</li>
+            <li>Containerized with Docker, microservices architecture</li>
+          </ul>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🧠</span>
+            <div class="project-stack">
+              <span>PyTorch</span><span>ResNet-50</span><span>MobileNetV2</span><span>Deep Learning</span>
+            </div>
+          </div>
+          <h3>Knowledge Distillation Framework</h3>
+          <p>Lightweight deep learning framework using knowledge distillation for efficient model compression — Standard KD, CKD, AFC, and AFC++ variants.</p>
+          <ul class="project-highlights">
+            <li>94.1% accuracy with significantly fewer parameters</li>
+            <li>Attention-guided feature alignment across architectures</li>
+            <li>ResNet-50 teacher → MobileNetV2 / ResNet-18 student</li>
+          </ul>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-icon">🖼</span>
+            <div class="project-stack">
+              <span>TensorFlow</span><span>CNN</span><span>LSTM</span><span>NLP</span>
+            </div>
+          </div>
+          <h3>AI Image Captioning System</h3>
+          <p>CNN-LSTM / Transformer-based image captioning combining computer vision with NLP for automatic description generation.</p>
+          <ul class="project-highlights">
+            <li>BLEU-1: 0.9243 · BLEU-2: 0.8972 · ROUGE: 0.5287</li>
+            <li>CNN encoders + LSTM/Transformer decoders</li>
+            <li>Optimized training workflows &amp; NLP metric evaluation</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-tags">
+            <span>Java</span><span>Python</span><span>C++</span><span>SQL</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend</h4>
+          <div class="skill-tags">
+            <span>Spring Boot</span><span>Spring Security</span><span>REST APIs</span><span>JWT</span><span>Microservices</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Databases</h4>
+          <div class="skill-tags">
+            <span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Cloud &amp; DevOps</h4>
+          <div class="skill-tags">
+            <span>Docker</span><span>Kubernetes</span><span>Linux</span><span>Git</span><span>Maven</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Machine Learning</h4>
+          <div class="skill-tags">
+            <span>PyTorch</span><span>TensorFlow</span><span>Scikit-Learn</span><span>OpenCV</span><span>NumPy</span><span>Pandas</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Core CS</h4>
+          <div class="skill-tags">
+            <span>DSA</span><span>DBMS</span><span>OS</span><span>Networks</span><span>Distributed Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title" style="margin-top: 4rem;">Certifications</h2>
+      <div class="certs-grid">
+        <div class="cert-item">
+          <span class="cert-icon">🎓</span>
+          <div>
+            <strong>CS50x — Introduction to Computer Science</strong>
+            <span>Harvard University (edX)</span>
+          </div>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">☁</span>
+          <div>
+            <strong>Cloud Computing</strong>
+            <span>NPTEL — IIT Kharagpur · Top 5%</span>
+          </div>
+        </div>
+        <div class="cert-item">
+          <span class="cert-icon">🔵</span>
+          <div>
+            <strong>Google Cloud Skills Campaign</strong>
+            <span>Fundamentals of Google Cloud</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="section-inner contact-inner">
+      <h2>Let's build something.</h2>
+      <p>Open to full-time roles, internships, and freelance projects. I respond to every serious inquiry.</p>
+      <div class="contact-links">
+        <a href="mailto:revanthreddyavuthu@gmail.com" class="btn btn-primary">revanthreddyavuthu@gmail.com</a>
+        <a href="https://github.com/RevanthReddyAvuthu" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        <a href="tel:+917569748385" class="btn btn-ghost">+91 75697 48385</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="mono">© 2025 Revanth Reddy Avuthu · NIT Andhra Pradesh · CSE '26</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
